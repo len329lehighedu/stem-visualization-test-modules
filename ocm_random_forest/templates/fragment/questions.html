@@ -1,0 +1,15 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Check yourself</p>
+      <h2>Questions</h2>
+    </div>
+  </section>
+  <div class="sv-qa"><details><summary>Why does training R2 rise as max_depth rises while test R2 stalls or falls?</summary><p>Deeper trees memorise the training rows; the gap between train and test is overfitting.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does the catalyst-grouped test score lower than the random one?</summary><p>Unseen catalysts are harder than catalysts whose other experiments were seen in training.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does adding conversion as an input raise the test score so much?</summary><p>Conversion already contains the answer: yield is roughly conversion times selectivity.</p></details></div>
+  <div class="sv-qa"><details><summary>Which error group hides behind the average test R2?</summary><p>Look at the per-catalyst and per-temperature errors; a few groups can dominate.</p></details></div>
+  <div class="sv-qa"><details><summary>Why can impurity importance over-state continuous features?</summary><p>Impurity importance favours features with many split points.</p></details></div>
+  <div class="sv-qa"><details><summary>What does the predicted-against-measured plot show that a single R2 does not?</summary><p>Where the errors occur: systematic bias, spread, and the high-yield range.</p></details></div>
+</div>

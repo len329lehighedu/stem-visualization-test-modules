@@ -1,0 +1,23 @@
+{# section: order=40 label="Overfitting" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The idea</p>
+      <h2>Overfitting</h2>
+      <p class="sv-lead">A model that fits its training data very closely may still predict new experiments badly.</p>
+    </div>
+    <ol class="sv-steps">
+      <li><b>Sweep</b><span>refit the forest at each depth</span></li>
+      <li><b>Compare</b><span>training against validation error</span></li>
+      <li><b>Find</b><span>the lowest validation error</span></li>
+    </ol>
+  </section>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Reading the curves</h3><p>Training error falls as depth grows. Validation error falls, then flattens or rises.</p></div>
+    <div class="sv-card"><h3>The gap</h3><p>The distance between the two curves is the memorisation signal. The best depth is the lowest validation error.</p></div>
+    <div class="sv-card"><h3>Random against grouped</h3><p>On a random split the same catalyst can appear in training and validation, so validation error looks better than on a catalyst-grouped split.</p></div>
+    <div class="sv-card"><h3>More trees</h3><p>More trees smooth the curves but do not by themselves create a larger gap.</p></div>
+  </div>
+  <p class="sv-callout">A near-zero training error does not by itself show a good model.</p>
+  <p class="sv-center"><a href="#" class="sv-jump" data-jump="app">Explore the module</a></p>
+</div>

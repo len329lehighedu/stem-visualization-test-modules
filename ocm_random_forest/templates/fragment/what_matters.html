@@ -1,0 +1,21 @@
+{# section: order=40 label="What matters" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Reading the model</p>
+      <h2>What matters</h2>
+      <p class="sv-lead">Which inputs the forest relies on, and how the predicted C2 yield moves as one input changes.</p>
+    </div>
+    <ol class="sv-steps">
+      <li><b>Importance</b><span>scramble one input on validation data</span></li>
+      <li><b>Curve</b><span>average prediction as one input moves</span></li>
+    </ol>
+  </section>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Reliance, not cause</h3><p>Importance measures how much the model depends on an input, not whether that input causes the yield.</p></div>
+    <div class="sv-card"><h3>Reading the bars</h3><p>The longer the bar, the more the error grows when that input is scrambled; the error bar shows how much this varies between shuffles.</p></div>
+    <div class="sv-card"><h3>Reading the curve</h3><p>The curve averages predictions over the data with the other inputs held at their own values.</p></div>
+    <div class="sv-card"><h3>Where data is missing</h3><p>The grey marks show where real experiments lie; where the curve runs through an empty region, do not trust it.</p></div>
+  </div>
+  <p class="sv-callout">Question: why can a large importance still mislead if two inputs are strongly correlated?</p>
+</div>

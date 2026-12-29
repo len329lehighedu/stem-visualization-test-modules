@@ -1,0 +1,24 @@
+{# section: order=10 label="About" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The question</p>
+      <h2>How well can a random forest predict C2 yield?</h2>
+      <p class="sv-lead">From the reaction conditions and catalyst composition, can a model predict the C2 yield of oxidative coupling of methane for an experiment it has not measured?</p>
+    </div>
+    <ol class="sv-steps">
+      <li><b>Explore</b><span>look at the 12,708 experiments</span></li>
+      <li><b>Train</b><span>fit a random forest</span></li>
+      <li><b>Split</b><span>random rows or unseen catalysts</span></li>
+      <li><b>Read</b><span>scores and plots</span></li>
+      <li><b>Overfitting</b><span>where the forest starts to memorise</span></li>
+      <li><b>Next</b><span>propose the next experiment (Next experiment tab)</span></li>
+    </ol>
+  </section>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>The problem</h3><p>12,708 real experiments; the model must predict yield it has not measured.</p></div>
+    <div class="sv-card"><h3>Why it matters</h3><p>A high training score can hide a model that fails on new catalysts.</p></div>
+    <div class="sv-card"><h3>Overfitting</h3><p>The Overfitting tab opens without fitting anything; press Compute sweep to see where the forest starts to memorise.</p></div>
+  </div>
+  <p class="sv-center"><a href="#" class="sv-jump" data-jump="app">Explore the module</a></p>
+</div>

@@ -1,0 +1,20 @@
+{# section: order=20 label="Random forest" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The method</p>
+      <h2>Random forest regression</h2>
+      <p class="sv-lead">A random forest averages many decision trees, each grown on a random sample of rows, so the average is more stable than one tree.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ R^2 = 1 - \frac{\sum_i (y_i - \hat{y}_i)^2}{\sum_i (y_i - \bar{y})^2} \]</div>
+  <div class="sv-equation">\[ \mathrm{RMSE} = \sqrt{\frac{1}{n}\sum_i (y_i - \hat{y}_i)^2}, \qquad \mathrm{MAE} = \frac{1}{n}\sum_i |y_i - \hat{y}_i| \]</div>
+  <p>RMSE and MAE are in percentage points of C2 yield.</p>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Random split</h3><p>Rows of one catalyst can fall in both train and test, which flatters the score.</p></div>
+    <div class="sv-card"><h3>Split by catalyst</h3><p>Test catalysts are unseen; the honest score is usually lower.</p></div>
+    <div class="sv-card"><h3>Hyperparameters</h3><p>n_estimators sets the number of trees; max_depth sets how deep each tree grows. Deep trees fit the training split closely and may generalise worse.</p></div>
+    <div class="sv-card"><h3>Leakage</h3><p>Outcome columns such as conversion already contain the answer, so including them inflates the score.</p></div>
+  </div>
+  <p class="sv-callout">Integer codes for elements and supports are treated as numbers by the trees; this is an approximation.</p>
+</div>

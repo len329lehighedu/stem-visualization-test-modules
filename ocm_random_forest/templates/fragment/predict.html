@@ -1,0 +1,23 @@
+{# section: order=40 label="Predict" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Ask the forest</p>
+      <h2>What would this experiment give?</h2>
+      <p class="sv-lead">Pick a catalyst and set the temperature and flows; the forest returns a predicted C2 yield.</p>
+    </div>
+    <ol class="sv-steps">
+      <li><b>Choose</b><span>catalyst and conditions</span></li>
+      <li><b>Predict</b><span>press Predict</span></li>
+      <li><b>Read</b><span>number, band and neighbours</span></li>
+    </ol>
+  </section>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Mean of trees</h3><p>The prediction is the average of the individual trees.</p></div>
+    <div class="sv-card"><h3>The band</h3><p>The band is the middle 90% of the tree predictions; it is not a guaranteed error.</p></div>
+    <div class="sv-card"><h3>Outside the data</h3><p>The status line warns when a setting lies outside the training range of that catalyst and names the inputs.</p></div>
+    <div class="sv-card"><h3>Unset inputs</h3><p>Inputs without a control are set to the catalyst's training median, and the tab says so.</p></div>
+  </div>
+  <p class="sv-callout">The spread between trees can look narrow outside the data while the prediction is wrong.</p>
+  <div class="sv-qa"><details><summary>Why can a narrow band still be wrong outside the data?</summary><p>Every tree extrapolates the edge of its training data, so the trees agree with each other even when all of them are wrong.</p></details></div>
+</div>
