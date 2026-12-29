@@ -1,0 +1,14 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Check yourself</p>
+      <h2>Questions</h2>
+    </div>
+  </section>
+  <div class="sv-qa"><details><summary>Why does a higher noise level make spurious terms appear?</summary><p>Noise makes the estimated derivatives jagged, so small coefficients on wrong terms can fit the noise.</p></details></div>
+  <div class="sv-qa"><details><summary>Why can a low training error still hide a wrong equation?</summary><p>A flexible library can fit the training segment closely while failing at new starting points.</p></details></div>
+  <div class="sv-qa"><details><summary>What happens if the library lacks the true term?</summary><p>The true term cannot be found, so the equation is wrong however well it fits.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does a too-high threshold give an empty model?</summary><p>Every coefficient falls below it, so all terms are pruned.</p></details></div>
+  <div class="sv-qa"><details><summary>Why must uploaded data be judged by hold-out error alone?</summary><p>There is no true equation to compare with, so only predictive checks remain.</p></details></div>
+</div>

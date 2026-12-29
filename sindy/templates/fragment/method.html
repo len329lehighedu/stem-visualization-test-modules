@@ -1,0 +1,18 @@
+{# section: order=20 label="SINDy method" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The method</p>
+      <h2>A sparse library model</h2>
+      <p class="sv-lead">The law is written as a linear combination of candidate terms.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ \dot{X} = \Theta(X)\,\Xi \]</div>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Library</h3><p>\(\Theta(X)\) holds polynomial terms up to the chosen degree, optionally with sin and cos of each state.</p></div>
+    <div class="sv-card"><h3>Derivatives</h3><p>A Savitzky-Golay filter with the chosen window estimates \(\dot{X}\) from the measured states.</p></div>
+    <div class="sv-card"><h3>STLSQ</h3><p>Least squares, then a hard threshold on small coefficients, repeated 10 times.</p></div>
+  </div>
+  <div class="sv-callout"><p>Noise makes derivatives jagged; a threshold that is too high removes true terms, too low keeps spurious ones.</p></div>
+  <p class="sv-center"><a href="#" class="sv-jump" data-jump="app">Explore the module</a></p>
+</div>
