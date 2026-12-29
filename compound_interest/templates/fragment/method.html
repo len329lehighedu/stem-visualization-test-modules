@@ -1,0 +1,23 @@
+{# section: order=20 label="Method" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The method</p>
+      <h2>Closed-form formulas, no fitted model</h2>
+      <p class="sv-lead">Every balance is computed exactly from the formulas below.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ FV = P(1+r)^n \]</div>
+  <p>Lump sum with compound growth, where \(r\) is the annual rate and \(n\) the years.</p>
+  <div class="sv-equation">\[ FV = P(1+rt) \]</div>
+  <p>Simple interest for contrast: a straight line.</p>
+  <div class="sv-equation">\[ i = (1+r)^{1/12}-1, \qquad FV = M\frac{(1+i)^{12n}-1}{i} \]</div>
+  <p>Monthly deposits are made at month end and compound on the equivalent monthly rate.</p>
+  <div class="sv-equation">\[ M = \frac{P}{12n} \quad\text{or}\quad M \text{ as entered} \]</div>
+  <p>Fair comparison: equal total paid-in, or equal monthly amount.</p>
+  <div class="sv-equation">\[ \text{real} = \frac{FV}{(1+\text{inf})^n}, \qquad \text{real return} = \frac{1+r}{1+\text{inf}}-1 \]</div>
+  <p>For 5% and 4% the real return is about 0.96%.</p>
+  <div class="sv-callout">
+    <p>Assumptions: the rate is fixed over the whole period, deposits are at month end, and money is shown in a generic currency unit. Taxes, fees and risky investments are out of scope.</p>
+  </div>
+</div>
