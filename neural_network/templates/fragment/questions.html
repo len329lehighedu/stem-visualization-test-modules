@@ -1,0 +1,13 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Questions</p>
+      <h2>Check what you see in the plots</h2>
+    </div>
+  </section>
+  <div class="sv-qa"><details><summary>Why does the validation loss rise after training loss keeps falling?</summary><p>The network starts to fit the noise in the training points, which the validation points do not share.</p></details></div>
+  <div class="sv-qa"><details><summary>What does one hidden neuron draw on the plane?</summary><p>A single tanh cut: a smooth, line-like band that changes across a line.</p></details></div>
+  <div class="sv-qa"><details><summary>Why do fewer points make memorization easier?</summary><p>With few points the network can pass through each one, so the boundary bends around single points.</p></details></div>
+  <div class="sv-qa"><details><summary>Why can a low training loss still give a poor boundary?</summary><p>Training loss only measures points the network has already seen; validation loss shows whether the boundary generalizes.</p></details></div>
+</div>

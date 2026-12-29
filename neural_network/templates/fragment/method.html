@@ -1,0 +1,18 @@
+{# section: order=20 label="Neuron and loss" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Neuron and loss</p>
+      <h2>How the network computes its boundary</h2>
+      <p class="sv-lead">Each hidden neuron is one line-like cut of the plane.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ h_j = \tanh(w_j \cdot x + b_j) \]</div>
+  <div class="sv-equation">\[ p = \sigma\left(\sum_j v_j h_j + c\right) \]</div>
+  <div class="sv-equation">\[ L = -\frac{1}{N}\sum_i \left[y_i \log p_i + (1-y_i)\log(1-p_i)\right] \]</div>
+  <ol>
+    <li>Gradient descent moves the weights against the loss gradient at a fixed learning rate (<i>learning rate</i>).</li>
+    <li>The number of hidden neurons (<i>Hidden neurons</i>) sets how flexible the boundary is.</li>
+    <li>Best epoch: the epoch with the lowest validation loss.</li>
+  </ol>
+</div>
