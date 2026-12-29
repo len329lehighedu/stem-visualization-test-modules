@@ -1,0 +1,7 @@
+Connection check for the 3x3 Image Convolution Explorer.
+
+module_theme.py exports: CONTROL_WIDTH, MAIN_HEIGHT, DIAGNOSTIC_HEIGHT, section_label, status_div, ok, error (plus THEME, COLORS, PALETTE). All are imported by tabs/filter_tab.py, tabs/worked_sum_tab.py and tabs/edges_scaling_tab.py.
+
+module_tabs.py exports build_tabs, imported by pixels_r.py. It finds tabs/*_tab.py and calls <id>_tab_layout(engine, storage), which matches the three tab files.
+
+No edit was required.

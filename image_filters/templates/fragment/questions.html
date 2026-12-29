@@ -1,0 +1,8 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <div class="sv-qa"><details><summary>Why does the blur kernel keep a white picture white in its middle?</summary><p>Its weights sum to 1, so a flat white area gives 255 times 1.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does the edge kernel make a flat white area black?</summary><p>Its weights sum to 0, so a flat area gives 0.</p></details></div>
+  <div class="sv-qa"><details><summary>What happens to a negative edge response under clipping?</summary><p>It is cut to 0 (black).</p></details></div>
+  <div class="sv-qa"><details><summary>Why do the border cells differ between zero and copy-edge modes?</summary><p>Zero treats outside pixels as black; copy-edge repeats the nearest edge pixel.</p></details></div>
+  <div class="sv-qa"><details><summary>What would the worked sum show if the kernel were flipped?</summary><p>The weights would multiply the mirrored neighbours, so asymmetric kernels would give different values.</p></details></div>
+</div>

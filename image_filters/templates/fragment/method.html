@@ -1,0 +1,16 @@
+{# section: order=20 label="Convolution" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Convolution</p>
+      <h2>The output at each cell is a weighted sum of its 3x3 neighbourhood.</h2>
+    </div>
+  </section>
+  <div class="sv-equation">\[ \text{out}(r,c) = \sum_{i,j\in\{-1,0,1\}} K(i+1,\,j+1)\,P(r+i,\,c+j) \]</div>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>No flipping</h3><p>Each weight multiplies the pixel directly beneath it.</p></div>
+    <div class="sv-card"><h3>Kernel sum</h3><p>A sum of 1 keeps brightness; 0 gives a dark map with only edges; above 1 brightens; below 1 darkens.</p></div>
+    <div class="sv-card"><h3>Borders</h3><p>Zero pads outside with 0; copy edge repeats the nearest edge pixel; skip leaves the 60 border cells blank.</p></div>
+    <div class="sv-card"><h3>Clip or rescale</h3><p>Clip cuts values to 0..255; rescale stretches the full range to 0..255.</p></div>
+  </div>
+</div>
