@@ -1,0 +1,30 @@
+{# section: order=20 label="Ridge and lasso" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The method</p>
+      <h2>Least squares with a penalty</h2>
+      <p class="sv-lead">Least squares minimizes the squared dollar errors between observed and predicted prices.</p>
+    </div>
+  </section>
+  <div class="sv-equation">
+    \[ \frac{1}{2n}\sum_i \left(y_i - b_0 - \mathbf{x}_i^\top \mathbf{b}\right)^2 + \lambda \,P(\mathbf{b}) \]
+  </div>
+  <p>The intercept is never penalized.</p>
+  <div class="sv-cards">
+    <div class="sv-card">
+      <h3>Ridge</h3>
+      <div class="sv-equation">\[ P(\mathbf{b}) = \sum_j b_j^2 \]</div>
+      <p>Shrinks all coefficients smoothly toward zero.</p>
+    </div>
+    <div class="sv-card">
+      <h3>Lasso</h3>
+      <div class="sv-equation">\[ P(\mathbf{b}) = \sum_j |b_j| \]</div>
+      <p>Can set coefficients to exactly zero.</p>
+    </div>
+  </div>
+  <div class="sv-callout">
+    <p><b>Standardization:</b> features are scaled on the training houses so the penalty treats them on equal footing.</p>
+    <p><b>Lambda:</b> \( \lambda = 10^{\text{log10}\lambda} \) is the penalty strength.</p>
+  </div>
+</div>
