@@ -1,0 +1,33 @@
+# STEM visualization: test modules
+
+Interactive teaching modules that the agents of Module Foundry built while the platform was being tested (December 2026). Each folder is one
+module and runs on its own:
+
+```bash
+cd sindy
+pip install -r requirements.txt
+python3 flask_app.py
+```
+
+These are test results, not finished modules: some have small open points. They show what the agents make from a sentence or two.
+
+| Module | What it teaches |
+| --- | --- |
+| [acid_base_titration](acid_base_titration/) | pH curves, equivalence points and indicators |
+| [compound_interest](compound_interest/) | Compound interest and inflation: a lump sum against monthly deposits |
+| [decision_trees_and_forests](decision_trees_and_forests/) | A decision tree beside a random forest, and how overfitting happens |
+| [dijkstra](dijkstra/) | The shortest path, step by step |
+| [fourier_series](fourier_series/) | Square, triangle and sawtooth waves built from harmonics (its tabs are in Spanish) |
+| [heat_equation_2d](heat_equation_2d/) | Hot spots on a metal plate, played over time |
+| [house_prices_regression](house_prices_regression/) | Linear regression with ridge and lasso on house prices, with a CSV to download |
+| [image_filters](image_filters/) | Draw on a 16x16 grid and see blur, sharpen and edge detection work |
+| [k_means_clustering](k_means_clustering/) | k-means on your own CSV, with missing values |
+| [k_nearest_neighbours](k_nearest_neighbours/) | How the decision boundary changes with k, and what overfitting looks like on test data |
+| [medical_screening_tests](medical_screening_tests/) | What a positive test means: 1000 people as dots, and a quiz |
+| [pendulum](pendulum/) | The small-angle formula against the true period |
+| [potential_well](potential_well/) | A quantum particle in a finite well |
+| [random_walk](random_walk/) | How a random walk turns into diffusion |
+| [reaction_kinetics](reaction_kinetics/) | Zero, first and second order reactions, half-lives and the effect of temperature |
+| [sindy](sindy/) | Finds the equation behind noisy time series (Van der Pol, damped spring, Lorenz, or your own CSV) |
+| [sorting_algorithms](sorting_algorithms/) | Quicksort against bubble sort, step by step |
+| [waves](waves/) | Waves for high school students |
