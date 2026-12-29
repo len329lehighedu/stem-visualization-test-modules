@@ -1,0 +1,37 @@
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Method</p>
+      <h2>Sparse identification of nonlinear dynamics</h2>
+      <p class="sv-lead">Write the rate of change as a sparse combination of candidate functions.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ \dot{X} = \Theta(X)\, \Xi \]</div>
+  <p>Here \(X\) holds the states, \(\Theta(X)\) is the library of candidate terms and \(\Xi\) are the unknown coefficients. Most entries of \(\Xi\) should be zero.</p>
+  <div class="sv-callout"><b>Library.</b> Monomials up to the chosen degree, including the constant. With Fourier terms on, \(\sin(x_i)\) and \(\cos(x_i)\) are added for every state.</div>
+  <div class="sv-card">
+    <h3>STLSQ loop</h3>
+    <ol>
+      <li>Solve a ridge least-squares fit \((A^\top A + \alpha I)\xi = A^\top b\).</li>
+      <li>Set coefficients with \(|\xi| &lt; \text{threshold}\) to zero.</li>
+      <li>Refit on the surviving terms and repeat until the support stops changing.</li>
+    </ol>
+  </div>
+  <div class="sv-callout"><b>Bootstrap ensemble (optional).</b> Bootstrap aggregation of STLSQ fits, using the same library and threshold as the single fit. Inclusion probabilities show how often each term survives resampling; see the <a href="#" class="sv-jump" data-jump="ensemble">Ensemble</a> section.</div>
+  <p>The single fit remains the model used by Test and Predict.</p>
+  <h3>What each hyperparameter changes</h3>
+  <table class="sv-table">
+    <tr><th>Control</th><th>Effect</th></tr>
+    <tr><td>Noise</td><td>More noise makes derivatives noisy, so spurious terms appear.</td></tr>
+    <tr><td>Train fraction</td><td>Less training data gives poorer coefficients; the split is by time.</td></tr>
+    <tr><td>Degree</td><td>Higher degree adds candidates and the risk of spurious terms.</td></tr>
+    <tr><td>Fourier terms</td><td>Adds sin and cos so the pendulum's sine term can be found exactly.</td></tr>
+    <tr><td>Threshold</td><td>Higher threshold removes more terms; too high gives an all-zero model.</td></tr>
+    <tr><td>Ridge alpha</td><td>Shrinks coefficients; large values bias the survivors toward zero.</td></tr>
+    <tr><td>Derivative method</td><td>Savitzky-Golay reduces noise but slightly blurs sharp dynamics.</td></tr>
+    <tr><td>Ensemble mode</td><td>Off gives the single fit only; on adds bootstrap inclusion and spread.</td></tr>
+    <tr><td>Ensemble size B</td><td>More members give smoother probabilities but take longer.</td></tr>
+    <tr><td>Robust cutoff</td><td>Display only: terms at or above it are labelled robust.</td></tr>
+  </table>
+  <div class="sv-callout"><b>Limits.</b> Finite differences amplify noise. A polynomial only approximates \(\sin(x)\), so without Fourier terms the pendulum fit is approximate.</div>
+</div>

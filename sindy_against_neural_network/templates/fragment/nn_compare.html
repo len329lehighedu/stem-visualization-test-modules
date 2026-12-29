@@ -1,0 +1,22 @@
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">NN vs SINDy</p>
+      <h2>Can a flexible model that fits noisy training data also predict beyond it?</h2>
+      <p class="sv-lead">Both models learn from the same noisy training window of the selected Train run. Fit means matching that window; forecast means predicting later in time on the same trajectory.</p>
+    </div>
+    <ol class="sv-steps">
+      <li><b>Fit</b><span>match the training window</span></li>
+      <li><b>Forecast</b><span>predict the later span</span></li>
+      <li><b>Compare</b><span>read the error over time</span></li>
+    </ol>
+  </section>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Reading the plots</h3><p>The fit plot shows how closely each model matches the training points. The forecast plot shows where each prediction leaves the true (dashed) curve. The error plot shows how fast each error grows after the window ends.</p></div>
+    <div class="sv-card"><h3>Two buttons</h3><p>Fit both and forecast retrains both models. Refit at this noise level regenerates built-in data and reports how each forecast error changed against the previous result.</p></div>
+    <div class="sv-card"><h3>Capacity</h3><p>Width and training length change how closely the network follows the data. More capacity can fit the noise instead of the system.</p></div>
+  </div>
+  <div class="sv-callout"><p>Predict first: commit to a guess in the guess box, then compare it with the outcome line in the result summary.</p></div>
+  <p>A model is flagged diverged when its forecast error exceeds ten times its training RMSE. The noise slider is disabled for uploaded CSV data; the forecast error then includes the noise floor.</p>
+  <p class="sv-callout">The result depends on the system and the noise. This tab does not declare a winner in advance.</p>
+</div>

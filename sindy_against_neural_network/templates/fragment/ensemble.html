@@ -1,0 +1,28 @@
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Ensemble</p>
+      <h2>Would these equations survive different noise and different data?</h2>
+      <p class="sv-lead">Resample whole trajectory segments, refit the same sparse model, and see which terms keep coming back.</p>
+    </div>
+    <ol class="sv-steps">
+      <li><b>Resample</b><span>draw whole segments with replacement, B times</span></li>
+      <li><b>Refit</b><span>same library, threshold and ridge as the single fit</span></li>
+      <li><b>Count</b><span>how often each term survives</span></li>
+      <li><b>Judge</b><span>robust or fragile against the cutoff</span></li>
+    </ol>
+  </section>
+  <div class="sv-equation">\[ p_k = \frac{1}{B_{\text{valid}}} \sum_{b} \mathbf{1}\left[\xi^{(b)}_k \neq 0\right] \]</div>
+  <div class="sv-card">
+    <h3>Inclusion probability</h3>
+    <p>The fraction of valid members that keep a term. Members that drop a term count as zero for that coefficient.</p>
+  </div>
+  <div class="sv-card">
+    <h3>Spread</h3>
+    <p>The median coefficient across members, with the 5th to 95th percentile range shown as an error bar.</p>
+  </div>
+  <div class="sv-callout"><b>Robust versus fragile.</b> Terms at or above the robust cutoff are robust; terms below it are fragile. A higher cutoff flags more terms as fragile.</div>
+  <div class="sv-callout"><b>Block fallback.</b> When fewer than 4 segments exist, contiguous blocks of about 5% of the rows are resampled instead of whole segments.</div>
+  <div class="sv-callout"><b>Caveats.</b> Correlated terms can substitute for each other. A single upload gives a weaker ensemble than multi-trajectory data. High inclusion does not prove that a term is causal.</div>
+  <p class="sv-center"><a href="#" class="sv-jump" data-jump="app">Turn on ensemble mode on the Train tab</a></p>
+</div>

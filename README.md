@@ -37,5 +37,6 @@ These are test results, not finished modules: some have small open points. They 
 | [random_walk](random_walk/) | How a random walk turns into diffusion |
 | [reaction_kinetics](reaction_kinetics/) | Zero, first and second order reactions, half-lives and the effect of temperature |
 | [sindy](sindy/) | Finds the equation behind noisy time series (Van der Pol, damped spring, Lorenz, or your own CSV) |
+| [sindy_against_neural_network](sindy_against_neural_network/) | SINDy beside a small neural network on the same noisy data: which one still holds outside the training range |
 | [sorting_algorithms](sorting_algorithms/) | Quicksort against bubble sort, step by step |
 | [waves](waves/) | Waves for high school students |

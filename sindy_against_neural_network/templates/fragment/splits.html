@@ -1,0 +1,30 @@
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Splits</p>
+      <h2>Does the way you cut data into training and validation change the equation?</h2>
+      <p class="sv-lead">The split decides which points the model learns from and which it is judged on. Some splits make the validation score look better than it really is.</p>
+    </div>
+    <ol class="sv-steps">
+      <li><b>Time-based</b><span>the earlier part trains, the later part validates</span></li>
+      <li><b>Random samples</b><span>single points chosen at random for training</span></li>
+      <li><b>Random blocks</b><span>consecutive blocks chosen at random</span></li>
+      <li><b>Compare</b><span>fit all three and read the table</span></li>
+    </ol>
+  </section>
+  <div class="sv-card">
+    <h3>Time-based validation</h3>
+    <p>The model trains on the earlier part of the trajectory and must predict a stretch of motion it has never seen. Errors grow as the forecast moves away from the training data, so the score is honest but usually larger.</p>
+  </div>
+  <div class="sv-card">
+    <h3>Why random sampling leaks</h3>
+    <p>Neighbouring points share the derivative smoothing window and nearly identical states. A validation point next to a training point is almost a copy of it, so the random sample score looks better than the model deserves.</p>
+  </div>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Rollout</h3><p>The model runs forward from the first held-out point over each held-out stretch. Random samples leave only single points, so the rollout reads n/a or near zero: part of the lesson.</p></div>
+    <div class="sv-card"><h3>Pointwise</h3><p>The predicted derivative is compared with the estimated derivative at every held-out point.</p></div>
+  </div>
+  <div class="sv-callout"><b>What the block length controls.</b> Random blocks keep consecutive samples together. Longer blocks reduce leakage across the boundary and make validation more honest, but leave less data to train on; too long a block can leave too few training rows for a fit.</div>
+  <div class="sv-callout"><b>Reading the comparison table.</b> If the surviving terms differ, or the errors differ by more than 2x, the split is changing the answer.</div>
+  <p class="sv-center"><a href="#" class="sv-jump" data-jump="app">Compare the splits on the Train tab</a></p>
+</div>

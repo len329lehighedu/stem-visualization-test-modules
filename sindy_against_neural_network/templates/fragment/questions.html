@@ -1,0 +1,14 @@
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Check your understanding</p>
+      <h2>Questions about the plots</h2>
+    </div>
+  </section>
+  <div class="sv-qa"><details><summary>Why does a noisy fit gain spurious terms?</summary><p>Finite differences amplify noise, so the derivative estimates contain errors that the library can partly fit with extra terms.</p></details></div>
+  <div class="sv-qa"><details><summary>What does raising the threshold do to the equations?</summary><p>It removes more coefficients. Too high a value removes true terms and can leave an all-zero model.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does a degree-5 library not guarantee a better model?</summary><p>More candidates make the columns more collinear and give the sparse fit more room to choose wrong terms.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does a pendulum fit without Fourier terms come out only approximate?</summary><p>A polynomial can only approximate sin(x), so the equation is close to correct but not exact.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does the Lorenz forecast drift even when the coefficients are exact?</summary><p>Lorenz is chaotic: nearby trajectories separate exponentially, so any small initial error grows quickly.</p></details></div>
+  <div class="sv-qa"><details><summary>Why are uploads compared with data and not with a true system?</summary><p>An uploaded file has no known governing equations, so the only available reference is the observed trajectory.</p></details></div>
+</div>
