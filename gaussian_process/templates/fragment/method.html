@@ -1,0 +1,18 @@
+{# section: order=20 label="Gaussian process" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The method</p>
+      <h2>A Gaussian process with a squared-exponential kernel</h2>
+      <p class="sv-lead">Temperature is rescaled to u in [0, 1] and the rate to standardised units using the observed data.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ k(u,u') = \exp\!\left(-\frac{(u-u')^2}{2\ell^2}\right) \]</div>
+  <div class="sv-equation">\[ \mu_* = k_*^\top (K + \sigma_n^2 I)^{-1} y, \qquad \sigma_*^2 = k(u_*,u_*) - k_*^\top (K+\sigma_n^2 I)^{-1} k_* \]</div>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>The band</h3><p>The band is the mean plus or minus 2 standard deviations. It is uncertainty about the underlying rate, not the scatter of the measurements.</p></div>
+    <div class="sv-card"><h3>Length scale</h3><p>Short length scale gives a wiggly fit; long length scale gives a stiff smooth fit.</p></div>
+    <div class="sv-card"><h3>Noise</h3><p>Large noise makes the curve average over points rather than pass through them.</p></div>
+  </div>
+  <div class="sv-callout"><p>Draws from the posterior are plausible curves that all agree with the data; the band summarises them.</p></div>
+</div>
