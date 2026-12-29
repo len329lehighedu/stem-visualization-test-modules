@@ -1,0 +1,29 @@
+{# section: order=20 label="Serie de Fourier" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">El metodo</p>
+      <h2>Serie de Fourier parcial</h2>
+      <p class="sv-lead">Con periodo 2&pi;, cada onda impar se escribe como suma de senos.</p>
+    </div>
+  </section>
+  <div class="sv-equation">
+    $$f(x) \approx \sum_{n=1}^{N} b_n \sin(n x)$$
+  </div>
+  <div class="sv-equation">
+    $$b_n = \frac{4}{\pi n}\ (n \text{ impar}),\quad \text{cuadrada}$$
+  </div>
+  <div class="sv-equation">
+    $$b_n = \frac{2(-1)^{n+1}}{\pi n},\quad \text{diente de sierra}$$
+  </div>
+  <div class="sv-equation">
+    $$b_n = \frac{8(-1)^{(n-1)/2}}{\pi^2 n^2}\ (n \text{ impar}),\quad \text{triangular}$$
+  </div>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Espectro</h3><p>La amplitud de cada armonico es A_n = |b_n|. Cuadrada y diente de sierra decaen como 1/n; la triangular como 1/n&sup2;.</p></div>
+    <div class="sv-card"><h3>Que cambia con N</h3><p>El error medio baja; el pico junto al salto se estrecha, pero su altura se mantiene cerca del 9 % del salto.</p></div>
+  </div>
+  <div class="sv-callout">
+    <p>Por que: la suma parcial tiene un maximo cerca del salto que no desaparece con mas terminos (fenomeno de Gibbs).</p>
+  </div>
+</div>
