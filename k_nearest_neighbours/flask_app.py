@@ -82,7 +82,7 @@ def _start_bokeh(page_port: int) -> str:
 def _open_when_ready(url: str, bokeh_url: str) -> None:
     for _ in range(120):
         try:
-            urllib.request.urlopen(bokeh_url, timeout=1)
+            urllib.request.urlopen(bokeh_url.rsplit("/", 1)[0] + "/static/js/bokeh.min.js", timeout=5)  # never the app: each look would build it again
             break
         except OSError:
             time.sleep(0.5)
