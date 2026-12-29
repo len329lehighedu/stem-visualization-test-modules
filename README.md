@@ -14,6 +14,7 @@ These are test results, not finished modules: some have small open points. They 
 | Module | What it teaches |
 | --- | --- |
 | [acid_base_titration](acid_base_titration/) | pH curves, equivalence points and indicators |
+| [chemical_equilibrium](chemical_equilibrium/) | Le Chatelier's principle: predict the shift, then check it with the numbers |
 | [compound_interest](compound_interest/) | Compound interest and inflation: a lump sum against monthly deposits |
 | [decision_trees_and_forests](decision_trees_and_forests/) | A decision tree beside a random forest, and how overfitting happens |
 | [dijkstra](dijkstra/) | The shortest path, step by step |

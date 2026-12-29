@@ -1,0 +1,20 @@
+How to run this module
+======================
+
+You need Python 3.12, 3.13 or 3.14. Type the commands in this folder.
+
+1. Install the packages (once):
+
+   macOS, Linux:   python3 -m pip install -r requirements.txt
+   Windows:        python -m pip install -r requirements.txt
+
+   If pip refuses ("externally managed"), make an environment first: python3 -m venv .venv
+   then use .venv/bin/python instead of python3 in every command here.
+
+2. Start it:
+
+   macOS, Linux:   python3 flask_app.py
+   Windows:        python flask_app.py
+
+   This starts the Bokeh server and the page together and opens your browser.
+   Ctrl+C stops both.
