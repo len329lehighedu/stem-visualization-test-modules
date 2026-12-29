@@ -1,0 +1,14 @@
+{# section: order=20 label="Model" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div><p class="sv-eyebrow">The model</p><h2>A simulated town, step by step</h2><p class="sv-lead">Each person is susceptible (S), infected (I), recovered (R), vaccinated (V) or dead (D), with S+I+R+V+D = N.</p></div>
+  </section>
+  <div class="sv-equation">\[ \beta = R_0 / D, \qquad P(\text{infection per step}) = 1 - e^{-\lambda \Delta t}, \quad \Delta t = 0.25\ \text{day} \]</div>
+  <div class="sv-equation">\[ v_c = 1 - \frac{1}{R_0} \]</div>
+  <div class="sv-equation">\[ z = 1 - e^{-R_0 z}, \qquad z = s_0\,(1 - e^{-R_0 z}) \]</div>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Isolation</h3><p>A share of infectious people stay home after a delay; isolated people transmit at 10% of the normal rate.</p></div>
+    <div class="sv-card"><h3>Severity</h3><p>10% of infections are severe and need a bed. Death is 5% with a bed and 40% without. These constants are illustrative, not a real disease.</p></div>
+  </div>
+  <div class="sv-callout"><p>The structured town is qualitative only: the thresholds above do not apply exactly to it. The analytic checks are accurate to about 3 percentage points for the well-mixed town.</p></div>
+</div>

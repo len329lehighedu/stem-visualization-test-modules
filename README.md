@@ -17,6 +17,7 @@ These are test results, not finished modules: some have small open points. They 
 | [compound_interest](compound_interest/) | Compound interest and inflation: a lump sum against monthly deposits |
 | [decision_trees_and_forests](decision_trees_and_forests/) | A decision tree beside a random forest, and how overfitting happens |
 | [dijkstra](dijkstra/) | The shortest path, step by step |
+| [epidemic_sir](epidemic_sir/) | How an epidemic spreads, what R0 means, and what isolation and hospital beds change |
 | [fourier_series](fourier_series/) | Square, triangle and sawtooth waves built from harmonics (its tabs are in Spanish) |
 | [heat_equation_2d](heat_equation_2d/) | Hot spots on a metal plate, played over time |
 | [house_prices_regression](house_prices_regression/) | Linear regression with ridge and lasso on house prices, with a CSV to download |
