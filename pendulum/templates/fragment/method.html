@@ -1,0 +1,23 @@
+{# section: order=20 label="True period" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The method</p>
+      <h2>Exact period from the elliptic integral</h2>
+      <p class="sv-lead">No fitting or discovery happens here: the law is known and computed directly.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ \ddot{\theta} = -\frac{g}{L}\sin\theta \]</div>
+  <p>A point mass on a massless rigid rod, no friction.</p>
+  <div class="sv-equation">\[ T_0 = 2\pi\sqrt{L/g} \]</div>
+  <p>The small-angle sketch uses \(\sin\theta \approx \theta\); the period does not depend on amplitude.</p>
+  <div class="sv-equation">\[ T = 4\sqrt{L/g}\,K(m), \quad m = \sin^2(\theta_0/2) \]</div>
+  <p>\(K\) is the complete elliptic integral. Mass does not affect the period.</p>
+  <div class="sv-equation">\[ \text{error} = 100\,\frac{T_0 - T}{T} \]</div>
+  <p>The error is negative because \(T_0 < T\).</p>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Length</h3><p>Scales both periods by \(\sqrt{L}\); the error is unchanged.</p></div>
+    <div class="sv-card"><h3>Angle</h3><p>Raises the true period and the error; the formula \(T_0\) stays flat.</p></div>
+    <div class="sv-card"><h3>Tolerance</h3><p>Sets the largest angle whose error is acceptable.</p></div>
+  </div>
+</div>
