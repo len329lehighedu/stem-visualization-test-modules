@@ -100,4 +100,5 @@ if __name__ == "__main__":
         BOKEH_URL = _start_bokeh(port)
         threading.Thread(target=_open_when_ready, args=(f"http://127.0.0.1:{port}", BOKEH_URL), daemon=True).start()
     # Local only by default; set HOST=0.0.0.0 when deploying behind a proxy.
+    socket.getfqdn = lambda name="": name or "localhost"  # Python looks up the computer's name before it listens: half a minute on some Macs
     app.run(host=os.environ.get("HOST", "127.0.0.1"), port=port, debug=False, use_reloader=False)
