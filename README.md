@@ -19,6 +19,7 @@ These are test results, not finished modules: some have small open points. They 
 | [dijkstra](dijkstra/) | The shortest path, step by step |
 | [epidemic_sir](epidemic_sir/) | How an epidemic spreads, what R0 means, and what isolation and hospital beds change |
 | [fourier_series](fourier_series/) | Square, triangle and sawtooth waves built from harmonics (its tabs are in Spanish) |
+| [gradient_descent](gradient_descent/) | Learning rates, momentum and three landscapes, step by step |
 | [heat_equation_2d](heat_equation_2d/) | Hot spots on a metal plate, played over time |
 | [house_prices_regression](house_prices_regression/) | Linear regression with ridge and lasso on house prices, with a CSV to download |
 | [image_filters](image_filters/) | Draw on a 16x16 grid and see blur, sharpen and edge detection work |

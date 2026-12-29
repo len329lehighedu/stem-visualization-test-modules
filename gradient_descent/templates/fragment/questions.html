@@ -1,0 +1,15 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Questions</p>
+      <h2>Check your understanding</h2>
+    </div>
+  </section>
+  <div class="sv-qa"><details><summary>Why does a tiny learning rate look like it has stopped?</summary><p>Each step is a small fraction of the slope, so the ball moves only slightly per step.</p></details></div>
+  <div class="sv-qa"><details><summary>What happens to the loss when the learning rate is above 1.0 on the bowl?</summary><p>The factor \( (1-2\eta) \) has magnitude above 1, so x grows each step and the loss grows.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does the ball stall on the plateau when the slope is nearly zero?</summary><p>The update is proportional to the slope, so a flat slope gives a tiny step.</p></details></div>
+  <div class="sv-qa"><details><summary>Why can two different starts on the bumpy curve end in different minima?</summary><p>The ball falls into whichever basin its start lies in.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does momentum reduce zigzag in the valley?</summary><p>Momentum averages the alternating steep-direction gradients, which cancel, while the consistent gentle direction builds up.</p></details></div>
+  <div class="sv-qa"><details><summary>Why might a higher momentum overshoot the minimum?</summary><p>The accumulated velocity carries the ball past the minimum, and with high beta it takes many steps to slow down.</p></details></div>
+</div>

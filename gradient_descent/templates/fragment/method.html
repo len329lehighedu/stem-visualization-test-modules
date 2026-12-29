@@ -1,0 +1,26 @@
+{# section: order=20 label="Update rule" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Update rule</p>
+      <h2>Step against the slope</h2>
+      <p class="sv-lead">A ball on a curve moves downhill, opposite to the slope.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ x_{k+1} = x_k - \eta f'(x_k) \]</div>
+  <p>Here \( \eta \) is the learning rate.</p>
+  <div class="sv-equation">\[ v_{k+1} = \beta v_k - \eta f'(x_k), \qquad x_{k+1} = x_k + v_{k+1}, \qquad v_0 = 0 \]</div>
+  <p>This is heavy-ball momentum; \( \beta \) adds inertia.</p>
+  <div class="sv-callout">
+    <p>On the bowl \( f(x)=x^2 \), each step multiplies x by \( (1-2\eta) \), so the rate must satisfy \( \eta < 1 \).</p>
+  </div>
+  <div class="sv-equation">\[ \eta h < 2(1+\beta) \]</div>
+  <p>General stability limit for heavy-ball on a quadratic with curvature \( h \). On the bowl, \( h = 2 \) and \( \beta = 0 \), which gives \( \eta < 1 \).</p>
+  <table class="sv-table">
+    <tr><th>Setting</th><th>What it changes</th></tr>
+    <tr><td>Learning rate</td><td>step size</td></tr>
+    <tr><td>Momentum</td><td>inertia along the path</td></tr>
+    <tr><td>Start point</td><td>which basin the ball falls into</td></tr>
+  </table>
+  <p class="sv-center"><a href="#" class="sv-jump" data-jump="app">Try it in the app</a></p>
+</div>
