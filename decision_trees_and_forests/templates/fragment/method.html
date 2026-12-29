@@ -1,0 +1,23 @@
+{# section: order=20 label="Single tree vs forest" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The method</p>
+      <h2>Single tree vs forest</h2>
+      <p class="sv-lead">Both models share the same depth cap; the forest adds bootstrap samples, random features and a vote.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ G = 1 - \sum_k p_k^2 \]</div>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>One tree</h3><p>A tree splits one feature at a time, choosing the split that lowers Gini impurity. Depth controls how many splits it may make.</p></div>
+    <div class="sv-card"><h3>A forest</h3><p>Each tree sees a bootstrap sample and one random feature per split. The forest takes a majority vote.</p></div>
+    <div class="sv-card"><h3>Why averaging helps</h3><p>Independent jagged boundaries average into a smooth one, which lowers variance.</p></div>
+  </div>
+  <table class="sv-table">
+    <tr><th>Setting</th><th>What it changes</th></tr>
+    <tr><td>max_depth</td><td>Deep trees fit every point; shallow trees show blocks.</td></tr>
+    <tr><td>n_trees</td><td>More trees give a smoother, more stable forest boundary.</td></tr>
+    <tr><td>label_noise</td><td>More flipped labels widen the train/test gap.</td></tr>
+    <tr><td>n_points</td><td>Fewer points make both models overfit more.</td></tr>
+  </table>
+</div>

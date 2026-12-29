@@ -1,0 +1,14 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Check your understanding</p>
+      <h2>Questions</h2>
+    </div>
+  </section>
+  <div class="sv-qa"><details><summary>Why does a depth-20 tree reach near-100% training accuracy?</summary><p>Each leaf can hold a single point, so the tree memorizes the training labels, including the flipped ones.</p></details></div>
+  <div class="sv-qa"><details><summary>What happens to the boundary when a few labels are flipped?</summary><p>A deep tree bends around each flipped point and forms a small island, which does not generalize.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does averaging 50 trees smooth the boundary?</summary><p>Each tree makes different jagged errors; the majority vote cancels most of them.</p></details></div>
+  <div class="sv-qa"><details><summary>Why can a forest still show a large train/test gap?</summary><p>Each tree in the forest is still deep, so the averaged model can still memorize noise.</p></details></div>
+  <div class="sv-qa"><details><summary>Why do fewer points make the boundaries vary more across draws?</summary><p>With fewer points, each draw changes more of the data, so the fitted boundary changes more.</p></details></div>
+</div>
