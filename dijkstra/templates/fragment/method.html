@@ -1,0 +1,14 @@
+{# section: order=20 label="Dijkstra" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The method</p>
+      <h2>Relax edges from the closest node</h2>
+      <p class="sv-lead">Each step finalises one node and checks its neighbours. A distance changes only when a strictly shorter route is found.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ d[v] = \min\bigl(d[v],\; d[u] + w(u,v)\bigr) \]</div>
+  <div class="sv-callout">Ties keep the old predecessor. Equal alternatives do not change the path.</div>
+  <p>The graph, start node and end node change the run. The end node does not stop the run; it only selects which path is highlighted. Weights are integers from 0 to 99; invalid values are rejected and the previous value is kept.</p>
+  <p class="sv-center"><a href="#" class="sv-jump" data-jump="app">Explore the module</a></p>
+</div>

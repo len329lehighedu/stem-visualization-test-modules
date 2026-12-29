@@ -1,0 +1,21 @@
+{# section: order=10 label="About" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The question</p>
+      <h2>What is the cheapest route from one node to another?</h2>
+      <p class="sv-lead">In a weighted graph, the distance to each node is unknown until every route has been compared. Dijkstra's algorithm finds all of them by always finalising the closest unfinished node.</p>
+    </div>
+    <ol class="sv-steps">
+      <li><b>Start</b><span>distance 0 at the start, infinity elsewhere</span></li>
+      <li><b>Pick</b><span>the smallest tentative distance in the queue</span></li>
+      <li><b>Improve</b><span>neighbours through the picked node</span></li>
+      <li><b>Repeat</b><span>until the queue is empty</span></li>
+    </ol>
+  </section>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Why it matters</h3><p>Navigation, computer networks and planning all need shortest routes.</p></div>
+    <div class="sv-card"><h3>Why it works</h3><p>Once a node is picked, no longer route to it can exist, because all remaining routes are longer.</p></div>
+  </div>
+  <p class="sv-center"><a href="#" class="sv-jump" data-jump="app">Explore the module</a></p>
+</div>

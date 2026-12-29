@@ -1,0 +1,14 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Questions</p>
+      <h2>Check your understanding</h2>
+    </div>
+  </section>
+  <div class="sv-qa"><details><summary>Why is the node with the smallest tentative distance safe to finalise?</summary><p>All remaining routes start from unfinished nodes whose distance is at least as large, and weights are non-negative, so no later route can be shorter.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does the nearest neighbour not always get picked next? (Graph 1)</summary><p>Picking is by total distance from the start, not by the edge just used. A farther node can have a cheaper total route.</p></details></div>
+  <div class="sv-qa"><details><summary>Why can the first path found to the end be longer than the shortest? (Graph 2)</summary><p>A later node may reach the end more cheaply, and the distance is then replaced by the strictly shorter route.</p></details></div>
+  <div class="sv-qa"><details><summary>What happens to the path when one edge weight on it is raised?</summary><p>The shortest path may switch to another route whose total cost is now lower.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does an unreachable node keep infinite distance?</summary><p>No route from the start reaches it, so no relaxation ever gives it a finite distance.</p></details></div>
+</div>
