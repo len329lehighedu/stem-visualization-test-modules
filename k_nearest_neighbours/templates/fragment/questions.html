@@ -1,0 +1,14 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Questions</p>
+      <h2>Check your understanding</h2>
+    </div>
+  </section>
+  <div class="sv-qa"><details><summary>Why is training error exactly 0 at k=1?</summary><p>Each training point is its own nearest neighbour at distance 0.</p></details></div>
+  <div class="sv-qa"><details><summary>What happens to the boundary when k equals the number of training points?</summary><p>Every query gets the majority class, so the boundary disappears.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does test error at k=1 rise when label noise rises?</summary><p>Small k memorises the flipped training labels, which the clean test labels do not share.</p></details></div>
+  <div class="sv-qa"><details><summary>Why might the best k change between two resamples with the same settings?</summary><p>A small training sample varies a lot, so the test error curve moves.</p></details></div>
+  <div class="sv-qa"><details><summary>Why is a lower training error not proof of a better model?</summary><p>Training error is measured on points the model has already seen; only test error reflects new data.</p></details></div>
+</div>

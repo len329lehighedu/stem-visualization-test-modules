@@ -1,0 +1,18 @@
+{# section: order=20 label="Nearest neighbours" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Nearest neighbours</p>
+      <h2>Distance and majority vote</h2>
+      <p class="sv-lead">The rule is simple; the choice of k decides how it behaves.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ d(p, q) = \sqrt{(x_1-q_1)^2 + (x_2-q_2)^2} \]</div>
+  <div class="sv-callout">
+    <p>The prediction is the majority class among the k nearest training points. An even k can tie; then the class of the single nearest neighbour wins.</p>
+  </div>
+  <div class="sv-callout">
+    <p>Training error at k=1 is 0 because each training point is its own nearest neighbour. This is not evidence of a good model.</p>
+  </div>
+  <p>Test error is measured on 400 fresh points whose labels are clean. Flipped training labels are memorised at small k.</p>
+</div>
