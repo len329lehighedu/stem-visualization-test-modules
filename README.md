@@ -25,6 +25,7 @@ These are test results, not finished modules: some have small open points. They 
 | [k_means_clustering](k_means_clustering/) | k-means on your own CSV, with missing values |
 | [k_nearest_neighbours](k_nearest_neighbours/) | How the decision boundary changes with k, and what overfitting looks like on test data |
 | [medical_screening_tests](medical_screening_tests/) | What a positive test means: 1000 people as dots, and a quiz |
+| [outbreak_and_hospital_beds](outbreak_and_hospital_beds/) | An outbreak played day by day against the number of hospital beds |
 | [pendulum](pendulum/) | The small-angle formula against the true period |
 | [potential_well](potential_well/) | A quantum particle in a finite well |
 | [random_walk](random_walk/) | How a random walk turns into diffusion |
