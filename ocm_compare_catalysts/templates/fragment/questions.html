@@ -1,0 +1,12 @@
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Check understanding</p>
+      <h2>Questions to think about</h2>
+    </div>
+  </section>
+  <div class="sv-qa"><details><summary>Why does a grouped split give a lower R2 than a random row split?</summary><p>Replicate experiments of one catalyst leak information between train and test in a random split, which inflates R2. Grouping keeps each catalyst on one side.</p></details></div>
+  <div class="sv-qa"><details><summary>Why can accuracy look high when high-yield experiments are rare?</summary><p>A classifier that always predicts the common class scores high accuracy but has zero recall for the rare class.</p></details></div>
+  <div class="sv-qa"><details><summary>What does a train R2 much higher than test R2 indicate?</summary><p>The model has memorized training patterns that do not generalize: overfitting.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does a random forest not extrapolate beyond the data?</summary><p>Each tree predicts an average of training values, so predictions stay within the range seen in training.</p></details></div>
+</div>

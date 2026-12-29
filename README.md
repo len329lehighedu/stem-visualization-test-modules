@@ -29,6 +29,7 @@ These are test results, not finished modules: some have small open points. They 
 | [k_nearest_neighbours](k_nearest_neighbours/) | How the decision boundary changes with k, and what overfitting looks like on test data |
 | [medical_screening_tests](medical_screening_tests/) | What a positive test means: 1000 people as dots, and a quiz |
 | [neural_network](neural_network/) | A small neural network learns a decision boundary, and overfits when it is too large |
+| [ocm_compare_catalysts](ocm_compare_catalysts/) | Two catalysts side by side on real measurements, with a warning when they were tested under different conditions |
 | [ocm_random_forest](ocm_random_forest/) | A random forest on 12,708 catalysis experiments: honest scores, overfitting, what matters, prediction and the next experiment to do |
 | [outbreak_and_hospital_beds](outbreak_and_hospital_beds/) | An outbreak played day by day against the number of hospital beds |
 | [pendulum](pendulum/) | The small-angle formula against the true period |

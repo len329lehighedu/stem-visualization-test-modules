@@ -1,0 +1,27 @@
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Method</p>
+      <h2>Fit, split by catalyst, score</h2>
+      <p class="sv-lead">Regression predicts a yield from conditions; the classifier labels high C2 yield.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ R^2 = 1 - \frac{\sum_i (y_i - \hat y_i)^2}{\sum_i (y_i - \bar y)^2}, \qquad \mathrm{RMSE} = \sqrt{\tfrac{1}{n}\sum_i (y_i - \hat y_i)^2} \]</div>
+  <div class="sv-callout"><p>The split is grouped by catalyst name, so test catalysts are unseen during training.</p></div>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Linear</h3><p>A straight-line fit to the inputs.</p></div>
+    <div class="sv-card"><h3>Polynomial</h3><p>Degree 2 or 3 terms with ridge regularization.</p></div>
+    <div class="sv-card"><h3>Random forest</h3><p>Many trees capture interactions but do not extrapolate.</p></div>
+  </div>
+  <div class="sv-equation">\[ \text{label} = \mathbf{1}[C_2y \ge \text{threshold}] \]</div>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>SVM or logistic</h3><p>Trained on standardized features.</p></div>
+    <div class="sv-card"><h3>Metrics</h3><p>Confusion matrix, accuracy, precision, recall and F1 on the test set. Accuracy misleads when the positive class is rare.</p></div>
+  </div>
+  <table class="sv-table">
+    <tr><th>Control</th><th>Effect</th></tr>
+    <tr><td>Target, model, features</td><td>What is predicted and how</td></tr>
+    <tr><td>Seed, test fraction</td><td>The split and its variability</td></tr>
+    <tr><td>Threshold, kernel, C</td><td>The class labels and classifier boundary</td></tr>
+  </table>
+</div>

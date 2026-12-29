@@ -1,0 +1,13 @@
+How to run this module
+======================
+
+1. Install the packages (once):
+
+   python3 -m pip install -r requirements.txt
+
+2. Start it:
+
+   python3 flask_app.py
+
+   This starts the Bokeh server and the page together and opens your browser.
+   Ctrl+C stops both.
