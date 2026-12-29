@@ -1,0 +1,21 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <div class="sv-qa">
+    <details><summary>On Scaling, after you switch standardize off, what happens to the PC1 loading of the large-unit variable, and what in its units explains it?</summary><p>Its loading rises toward 1 in absolute value, because its values vary by thousands of units while the others vary by a few, so it dominates the covariance.</p></details>
+  </div>
+  <div class="sv-qa">
+    <details><summary>A large PC1 loading does not make a variable the most important one. What does the loading measure, and what else would you need to check?</summary><p>The loading measures the weight of the variable in the direction of most spread, given its units and correlations. Check the scaling, the other variables and the meaning of the variable before calling it important.</p></details>
+  </div>
+  <div class="sv-qa">
+    <details><summary>On the Variance tab, why does the captured variance peak at the PC1 angle, and how does it compare with the first eigenvalue there?</summary><p>PC1 is the direction of greatest spread, so no other direction captures more. At that angle the captured variance equals the first eigenvalue.</p></details>
+  </div>
+  <div class="sv-qa">
+    <details><summary>On the Variance tab, how many components does the cumulative line need to pass 90 percent, and where do you read that?</summary><p>Read it from the cumulative line on the variance ratio chart: find the first component where the line passes 0.9 on the vertical axis.</p></details>
+  </div>
+  <div class="sv-qa">
+    <details><summary>On Reconstruct, why does the error never rise as you keep more components?</summary><p>Each added component adds a direction that is orthogonal to the others and captures variance, so the leftover error (the dropped eigenvalues) can only shrink.</p></details>
+  </div>
+  <div class="sv-qa">
+    <details><summary>On the Loadings tab, when you colour the biplot by a text column, why do the loadings bars stay the same?</summary><p>Colour only changes how points are drawn. The colour column never enters the fit, so the loadings are unchanged.</p></details>
+  </div>
+</div>

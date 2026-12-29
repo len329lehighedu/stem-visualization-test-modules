@@ -1,0 +1,18 @@
+{# section: order=20 label="Method" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The mathematics, lightly</p>
+      <h2>Scores, loadings and explained variance</h2>
+      <p class="sv-lead">Each new axis is a weighted sum of the original variables, after centring and optionally standardizing.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ z_k = \sum_j v_{jk}\,x_j \]</div>
+  <p>The weights <code>v_jk</code> are the loadings. Their sign and size show how much each variable pushes the component.</p>
+  <div class="sv-equation">\[ \text{ratio}_k = \frac{\lambda_k}{\sum_i \lambda_i} \]</div>
+  <p>The eigenvalues come from the SVD of the data matrix; the ratio says how much of the total spread each component keeps.</p>
+  <div class="sv-equation">\[ \operatorname{var}(u^\top x) = \lambda_1\cos^2 t+\lambda_2\sin^2 t,\quad u=(\cos t,\sin t) \]</div>
+  <p>The angle slider rotates the direction <code>u</code>. The captured variance peaks at the first component's angle.</p>
+  <p>Reconstruction with <code>k</code> components keeps the first <code>k</code> weighted mixes; the error is the sum of the dropped eigenvalues.</p>
+  <div class="sv-callout"><b>Two misunderstandings to confront.</b> Unscaled variables dominate PC1 simply because their units are large. A large PC1 loading does not make a variable the most important one.</div>
+</div>

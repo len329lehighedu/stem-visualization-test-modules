@@ -28,6 +28,7 @@ These are test results, not finished modules: some have small open points. They 
 | [outbreak_and_hospital_beds](outbreak_and_hospital_beds/) | An outbreak played day by day against the number of hospital beds |
 | [pendulum](pendulum/) | The small-angle formula against the true period |
 | [potential_well](potential_well/) | A quantum particle in a finite well |
+| [principal_component_analysis](principal_component_analysis/) | Turn an axis to capture the most variance, then read components, scores and a biplot |
 | [random_walk](random_walk/) | How a random walk turns into diffusion |
 | [reaction_kinetics](reaction_kinetics/) | Zero, first and second order reactions, half-lives and the effect of temperature |
 | [sindy](sindy/) | Finds the equation behind noisy time series (Van der Pol, damped spring, Lorenz, or your own CSV) |
