@@ -1,0 +1,15 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Questions</p>
+      <h2>Check your understanding</h2>
+    </div>
+  </section>
+  <div class="sv-qa"><details><summary>Why does WCSS always fall as K increases?</summary><p>Adding a centroid can only reduce or keep the squared distances, so WCSS never rises.</p></details></div>
+  <div class="sv-qa"><details><summary>What changes when one column is in the thousands and the other near 1, without standardization?</summary><p>Distance is dominated by the large column, so clusters follow that axis.</p></details></div>
+  <div class="sv-qa"><details><summary>Why can two random starts give different clusters?</summary><p>K-means finds a local minimum; different starts can end in different minima.</p></details></div>
+  <div class="sv-qa"><details><summary>What does K-means return on uniform noise, and why is that a warning?</summary><p>It returns K clusters anyway, so a clustering result is not proof that groups exist.</p></details></div>
+  <div class="sv-qa"><details><summary>Why can dropping rows with missing values change the clusters?</summary><p>The remaining rows define the clusters, so removing rows changes the centres.</p></details></div>
+  <div class="sv-qa"><details><summary>Why is an elbow plot sometimes ambiguous?</summary><p>WCSS often falls smoothly, with no clear bend to pick K from.</p></details></div>
+</div>

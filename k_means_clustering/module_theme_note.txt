@@ -1,0 +1,1 @@
+Design kit (module_theme, module_tabs, templates/base.html) is supplied by the platform; tabs import from module_theme.
