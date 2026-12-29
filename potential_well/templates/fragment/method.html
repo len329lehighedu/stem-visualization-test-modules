@@ -1,0 +1,20 @@
+{# section: order=20 label="Physics" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The physics</p>
+      <h2>Solve the Schrodinger equation for a flat-bottom well</h2>
+      <p class="sv-lead">Inside the well the wave oscillates; outside it decays. Matching at the walls gives the allowed energies.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ u = \frac{kL}{2}, \qquad u_0 = \frac{L}{2}\sqrt{\frac{2mV_0}{\hbar^2}} \]</div>
+  <div class="sv-equation">\[ \text{even states: } u\tan u = \sqrt{u_0^2 - u^2} \]</div>
+  <div class="sv-equation">\[ \text{odd states: } -u\cot u = \sqrt{u_0^2 - u^2} \]</div>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Number of levels</h3><p>\( N = \lceil 2u_0/\pi \rceil \), so at least one level always exists.</p></div>
+    <div class="sv-card"><h3>Penetration depth</h3><p>\( \delta = \hbar/\sqrt{2m(V_0-E)} \). The outside probability is \( |C|^2/\kappa \).</p></div>
+    <div class="sv-card"><h3>Infinite well</h3><p>\( E_n = n^2 h^2/(8mL^2) \). The finite-well levels approach these as the depth grows.</p></div>
+  </div>
+  <div class="sv-callout"><b>What the controls change.</b> Depth: deeper wells hold more levels and leak less. Width: wider wells hold more levels, packed closer. State n: higher states have more nodes, higher energy and a longer tail.</div>
+  <p class="sv-center"><a href="#" class="sv-jump" data-jump="app">Explore the module</a></p>
+</div>
