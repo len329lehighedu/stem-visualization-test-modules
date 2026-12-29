@@ -1,0 +1,15 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Questions</p>
+      <h2>Check your understanding</h2>
+    </div>
+  </section>
+  <div class="sv-qa"><details><summary>Why does bubble sort need n-1 comparisons on a sorted list?</summary><p>One pass compares each neighbour once and makes no swaps, so the algorithm stops.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does quicksort with a last-element pivot need n(n-1)/2 on a sorted list?</summary><p>Each partition puts the pivot at the end, so one side is empty and the other has one fewer element.</p></details></div>
+  <div class="sv-qa"><details><summary>On a list of 10, why do the two counts look close?</summary><p>The quadratic and n log n curves are still near each other for small n.</p></details></div>
+  <div class="sv-qa"><details><summary>What does the gap look like at 200, and why?</summary><p>Bubble sort grows like n^2/2 while quicksort grows like n log n, so the ratio becomes large.</p></details></div>
+  <div class="sv-qa"><details><summary>Given a reversed list, which sort does more work, and by how much?</summary><p>Both need n(n-1)/2 comparisons on a reversed list, so they tie.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does the counter count comparisons but not swaps?</summary><p>Comparisons are the decisions the algorithm makes about order; swaps are a consequence and vary with implementation.</p></details></div>
+</div>

@@ -1,0 +1,32 @@
+{# section: order=20 label="Method" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Method</p>
+      <h2>Two sorts, one counting rule</h2>
+      <p class="sv-lead">Only element-to-element comparisons count. Loop checks and swaps do not.</p>
+    </div>
+  </section>
+  <div class="sv-cards">
+    <div class="sv-card">
+      <h3>Bubble sort</h3>
+      <p>Each pass compares neighbours and swaps when out of order. Pass i compares n-i-1 pairs. It stops after a pass with no swaps.</p>
+      <div class="sv-equation">\[ \text{worst case} = \frac{n(n-1)}{2} \]</div>
+    </div>
+    <div class="sv-card">
+      <h3>Quicksort</h3>
+      <p>The last element is the pivot. Every other element is compared once and sent left or right. Each side is then sorted the same way.</p>
+      <div class="sv-equation">\[ \approx 1.4\, n\log_2 n \text{ on random lists} \]</div>
+    </div>
+  </div>
+  <div class="sv-callout">
+    <p><b>A caveat.</b> With a fixed last-element pivot, quicksort on an already sorted list needs \( n(n-1)/2 \) comparisons, while bubble sort needs only \( n-1 \). Quicksort is not always faster.</p>
+  </div>
+  <table class="sv-table">
+    <tr><th>Control</th><th>What it changes</th></tr>
+    <tr><td>Your list</td><td>The input both sorts run on (1 to 12 whole numbers).</td></tr>
+    <tr><td>Preset</td><td>Loads a random, sorted, reversed or many-duplicates list.</td></tr>
+    <tr><td>Random length</td><td>Length of generated presets (8 to 12).</td></tr>
+    <tr><td>Trials per size</td><td>How many random lists are averaged in the size experiment.</td></tr>
+  </table>
+</div>
