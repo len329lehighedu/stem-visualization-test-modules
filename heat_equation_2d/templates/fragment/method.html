@@ -1,0 +1,23 @@
+{# section: order=20 label="Method" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Method</p>
+      <h2>The explicit finite-difference heat scheme</h2>
+      <p class="sv-lead">The heat equation with diffusivity alpha, solved on a square grid with an explicit time step.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ \partial T/\partial t = \alpha \nabla^2 T \]</div>
+  <p>Alpha is about 1.11e-4 m^2/s for copper, 1.2e-5 for steel and 3.4e-7 for glass. These are approximate textbook values.</p>
+  <div class="sv-equation">\[ T^{n+1} = T^n + r\,(T_E+T_W+T_N+T_S-4T^n), \quad r = \alpha\,\Delta t/\Delta x^2 \]</div>
+  <div class="sv-callout">
+    <p>The explicit scheme is stable when \( r \le 1/4 \), i.e. \( \Delta t_{max} = \Delta x^2/(4\alpha) \). A finer grid or a higher alpha shrinks this limit.</p>
+  </div>
+  <p>The highest-frequency checkerboard mode is multiplied by \( 1-8r \) each step. When \( r > 1/4 \) this factor is below \( -1 \), so the checkerboard grows.</p>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Fixed cold edges</h3><p>Edge nodes are held at 0, so heat drains out.</p></div>
+    <div class="sv-card"><h3>Insulated edges</h3><p>Edges mirror the interior, so the normal gradient is 0 and heat stays in.</p></div>
+  </div>
+  <p class="sv-center">This module does not show formal proofs, implicit methods or 3D.</p>
+  <p class="sv-center"><a href="#" class="sv-jump" data-jump="app">Explore the module</a></p>
+</div>

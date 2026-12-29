@@ -1,0 +1,16 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Questions</p>
+      <h2>Check your understanding</h2>
+      <p class="sv-lead">Each question points to the tab where you can test the answer.</p>
+    </div>
+  </section>
+  <div class="sv-qa"><details><summary>Plate tab: which pattern appears when the time step is too large, and why is it a checkerboard?</summary><p>A checkerboard appears. The highest-frequency mode is multiplied by 1-8r, which is below -1 when r is above 1/4, so neighbouring nodes alternate in sign.</p></details></div>
+  <div class="sv-qa"><details><summary>Stability tab: for a given grid and material, predict from the meter whether a time step is stable before pressing play.</summary><p>Compare dt with dt_max in the stability meter. Below the limit the run is stable; above it the run is unstable. Type yes or no in the prediction box to check.</p></details></div>
+  <div class="sv-qa"><details><summary>Stability tab: why does a smaller step not just mean more accuracy, while a larger one can fail completely?</summary><p>Above the limit the amplification factor of the highest mode exceeds 1 in size, so errors grow every step instead of decaying.</p></details></div>
+  <div class="sv-qa"><details><summary>Material &amp; Grid tab: why does doubling the grid size force the time step to about a quarter?</summary><p>dt_max is proportional to dx squared, and doubling the nodes halves dx, so dt_max falls to about a quarter.</p></details></div>
+  <div class="sv-qa"><details><summary>Material &amp; Grid tab: why do insulated edges keep the plate warm while fixed cold edges drain it?</summary><p>Fixed cold edges hold the boundary at 0 and remove heat. Insulated edges mirror the interior, so no heat crosses the boundary.</p></details></div>
+  <div class="sv-qa"><details><summary>Probe tab: why does the stable probe decay smoothly and the unstable probe oscillate and grow?</summary><p>The stable run has amplification factors between 0 and 1, so the field decays. The unstable run has a factor below -1 for the checkerboard mode, so it alternates and grows.</p></details></div>
+</div>
