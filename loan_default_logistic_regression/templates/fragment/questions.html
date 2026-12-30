@@ -1,0 +1,17 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Check your understanding</p>
+      <h2>Questions</h2>
+    </div>
+  </section>
+  <div class="sv-qa"><details><summary>Step 1: why is the probability never exactly 0 or 1?</summary><p>The logistic function approaches 0 and 1 only as the score goes to minus or plus infinity, so finite scores give probabilities strictly between 0 and 1.</p></details></div>
+  <div class="sv-qa"><details><summary>Step 1: what happens to the probability when a coefficient is set to 0?</summary><p>That input no longer changes the score, so applicants differ only through the other inputs.</p></details></div>
+  <div class="sv-qa"><details><summary>Step 2: why does raising the threshold increase the missed defaulters?</summary><p>A higher threshold refuses only applicants with higher probability, so more defaulters fall below it and are approved.</p></details></div>
+  <div class="sv-qa"><details><summary>Step 2: what is recall at a threshold of 0.5, and why is it that value?</summary><p>Recall is TP divided by all defaulters. Read it from the counts table at 0.5; it is whatever the model catches at that cut-off.</p></details></div>
+  <div class="sv-qa"><details><summary>Step 3: why is 90% accuracy not a sign of a good model here?</summary><p>Approving everyone already gives about 90% accuracy while catching no defaulters.</p></details></div>
+  <div class="sv-qa"><details><summary>Step 3: which two numbers describe the rare class better than accuracy?</summary><p>Precision and recall, which look only at the defaulters and the refusals.</p></details></div>
+  <div class="sv-qa"><details><summary>Step 4: why does a higher cost ratio lower the best threshold?</summary><p>A missed defaulter then costs more, so refusing more applicants (a lower threshold) pays off.</p></details></div>
+  <div class="sv-qa"><details><summary>Step 5: why does a single applicant's decision depend on the threshold, not only on the probability?</summary><p>The decision is refuse only when the probability reaches the threshold, so the same probability can be approved or refused under different cut-offs.</p></details></div>
+</div>

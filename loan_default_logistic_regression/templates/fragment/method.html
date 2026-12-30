@@ -1,0 +1,24 @@
+{# section: order=20 label="Logistic model" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The logistic model</p>
+      <h2>From inputs to a decision</h2>
+      <p class="sv-lead">Each applicant's standardised inputs are weighted and summed into a score. The logistic function turns the score into a probability of default, and a threshold turns the probability into approve or refuse.</p>
+    </div>
+  </section>
+  <div class="sv-equation">\[ s = b_0 + \sum_i b_i z_i \]</div>
+  <p>Here \(z_i\) are the standardised inputs: income, debt ratio and years employed. Each \(b_i\) is the change in score per standard deviation of that input.</p>
+  <div class="sv-equation">\[ p = \frac{1}{1+e^{-s}} \]</div>
+  <p>The S-shaped logistic function keeps \(p\) between 0 and 1. A large score gives \(p\) near 1; it is never exactly 0 or 1.</p>
+  <div class="sv-equation">\[ \text{refuse if } p \ge t \]</div>
+  <p>\(t\) is the decision threshold. A missed defaulter is approved but defaulted; a wrongly refused applicant is refused but would have repaid.</p>
+  <div class="sv-equation">\[ \text{precision} = \frac{TP}{TP+FP}, \quad \text{recall} = \frac{TP}{TP+FN}, \quad \text{accuracy} = \frac{TP+TN}{n} \]</div>
+  <p>Precision is undefined when no one is refused (\(TP+FP=0\)). Recall is undefined when no one defaults (\(TP+FN=0\)).</p>
+  <div class="sv-equation">\[ \text{cost} = r \cdot FN + FP \]</div>
+  <p>\(r\) is the cost of a missed defaulter in units of a wrongly refused customer.</p>
+  <div class="sv-callout">
+    <p><b>What each control changes.</b> The threshold moves the cut-off. The cost ratio moves the best cut-off. The coefficients tilt the curve. The intercept shifts it.</p>
+    <p><b>Note.</b> The model is fitted in advance on the built-in data. The metrics describe this fitted model in-sample on all 2000 applicants; they are not a test on new applicants.</p>
+  </div>
+</div>

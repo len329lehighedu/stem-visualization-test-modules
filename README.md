@@ -18,6 +18,7 @@ These are test results, not finished modules: some have small open points. They 
 | [compound_interest](compound_interest/) | Compound interest and inflation: a lump sum against monthly deposits |
 | [decision_trees_and_forests](decision_trees_and_forests/) | A decision tree beside a random forest, and how overfitting happens |
 | [dijkstra](dijkstra/) | The shortest path, step by step |
+| [enzyme_kinetics](enzyme_kinetics/) | Michaelis-Menten: how Vmax and Km come out of noisy measurements, the Lineweaver-Burk line against a direct fit, and two kinds of inhibitor |
 | [epidemic_sir](epidemic_sir/) | How an epidemic spreads, what R0 means, and what isolation and hospital beds change |
 | [fourier_series](fourier_series/) | Square, triangle and sawtooth waves built from harmonics (its tabs are in Spanish) |
 | [gaussian_process](gaussian_process/) | Gaussian process regression of a reaction rate: the uncertainty band, length scale and noise, and where to measure next |
@@ -27,6 +28,7 @@ These are test results, not finished modules: some have small open points. They 
 | [image_filters](image_filters/) | Draw on a 16x16 grid and see blur, sharpen and edge detection work |
 | [k_means_clustering](k_means_clustering/) | k-means on your own CSV, with missing values |
 | [k_nearest_neighbours](k_nearest_neighbours/) | How the decision boundary changes with k, and what overfitting looks like on test data |
+| [loan_default_logistic_regression](loan_default_logistic_regression/) | Logistic regression when only one in ten does not pay back: the decision threshold, and why accuracy misleads |
 | [medical_screening_tests](medical_screening_tests/) | What a positive test means: 1000 people as dots, and a quiz |
 | [neural_network](neural_network/) | A small neural network learns a decision boundary, and overfits when it is too large |
 | [ocm_compare_catalysts](ocm_compare_catalysts/) | Two catalysts side by side on real measurements, with a warning when they were tested under different conditions |
@@ -35,6 +37,7 @@ These are test results, not finished modules: some have small open points. They 
 | [pendulum](pendulum/) | The small-angle formula against the true period |
 | [potential_well](potential_well/) | A quantum particle in a finite well |
 | [principal_component_analysis](principal_component_analysis/) | Turn an axis to capture the most variance, then read components, scores and a biplot |
+| [q_learning_grid_world](q_learning_grid_world/) | An agent learns its way through a small maze by trial and error (some parts are not right yet) |
 | [random_walk](random_walk/) | How a random walk turns into diffusion |
 | [reaction_kinetics](reaction_kinetics/) | Zero, first and second order reactions, half-lives and the effect of temperature |
 | [sindy](sindy/) | Finds the equation behind noisy time series (Van der Pol, damped spring, Lorenz, or your own CSV) |

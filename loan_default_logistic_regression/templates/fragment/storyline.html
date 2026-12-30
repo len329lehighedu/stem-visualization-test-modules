@@ -1,0 +1,23 @@
+{# section: order=10 label="About" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The question</p>
+      <h2>Can a model tell which loan applicants will not pay back?</h2>
+      <p class="sv-lead">A bank must decide, for each applicant, whether to approve or refuse. Only about one applicant in ten defaults, so the decision is about finding a few risky people without refusing many good ones.</p>
+    </div>
+    <ol class="sv-steps">
+      <li><b>Weigh</b><span>the inputs</span></li>
+      <li><b>Add</b><span>them to a score</span></li>
+      <li><b>Convert</b><span>the score to a probability</span></li>
+      <li><b>Threshold</b><span>choose the cut-off</span></li>
+      <li><b>Count</b><span>the two kinds of error</span></li>
+    </ol>
+  </section>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>The 10% problem</h3><p>If about 10% of applicants default, a model that approves everyone is right 90% of the time and still catches no defaulters.</p></div>
+    <div class="sv-card"><h3>Two kinds of error</h3><p>A missed defaulter loses money. A wrongly refused good applicant loses business. The threshold decides which error you accept.</p></div>
+    <div class="sv-card"><h3>Why it matters</h3><p>Moving the cut-off and the cost of each error changes who gets a loan, so the choice is a judgement, not just a computation.</p></div>
+  </div>
+  <p class="sv-center"><a href="#" class="sv-jump" data-jump="app">Start with the Probability tab</a></p>
+</div>

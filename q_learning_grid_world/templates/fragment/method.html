@@ -1,0 +1,20 @@
+{# section: order=20 label="Q-learning" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The method</p>
+      <h2>Q-learning</h2>
+      <p class="sv-lead">Q(s,a) estimates the total reward from taking move a in cell s and then acting well.</p>
+    </div>
+  </section>
+  <div class="sv-equation">
+$$Q(s,a) \leftarrow Q(s,a) + \alpha\,(r + \gamma \max_{a'} Q(s',a') - Q(s,a))$$
+  </div>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Terminal cells</h3><p>When the move reaches the goal or the trap, the target is r alone, with no bootstrap.</p></div>
+    <div class="sv-card"><h3>Learning rate alpha</h3><p>How far one observation moves the value. Alpha 1 overwrites it.</p></div>
+    <div class="sv-card"><h3>Discount gamma</h3><p>How much future reward counts. Low values ignore distant goals.</p></div>
+    <div class="sv-card"><h3>Exploration epsilon</h3><p>Random move with probability epsilon, otherwise the best known move. Values start at -1, so a greedy agent can keep its first route.</p></div>
+    <div class="sv-card"><h3>Step cost</h3><p>Each move lowers the reward, which favours short routes.</p></div>
+  </div>
+</div>

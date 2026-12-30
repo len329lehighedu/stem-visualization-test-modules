@@ -1,0 +1,9 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <div class="sv-qa"><details><summary>Why does a low discount make a far goal look worthless?</summary><p>Future rewards are multiplied by gamma at each step, so with a small gamma the goal's value fades before it reaches distant cells.</p></details></div>
+  <div class="sv-qa"><details><summary>What happens to the value when alpha is 1?</summary><p>The old value is overwritten completely by the new target.</p></details></div>
+  <div class="sv-qa"><details><summary>Why can a greedy agent settle on the trap-side route?</summary><p>With no exploration it never tries the alternative, so a route found early, even a poor one, stays chosen.</p></details></div>
+  <div class="sv-qa"><details><summary>Why do early curves look noisy?</summary><p>Early values are still poor estimates and exploration moves are random, so single episodes vary a lot.</p></details></div>
+  <div class="sv-qa"><details><summary>What does step cost change in the best route?</summary><p>A higher step cost makes short routes more valuable relative to long safe walks.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does the trap value matter once the route is learned?</summary><p>The trap is a terminal cell with reward -1; routes that pass near it are penalised through the values of the cells leading to it.</p></details></div>
+</div>

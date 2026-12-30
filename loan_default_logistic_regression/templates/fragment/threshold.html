@@ -1,0 +1,18 @@
+{# section: order=40 label="Threshold" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">Step 2</p>
+      <h2>Move the cut-off</h2>
+      <p class="sv-lead">Each dot is an applicant coloured by the true outcome. The highlighted dots are the two kinds of error.</p>
+    </div>
+  </section>
+  <ul>
+    <li>Missed defaulters are approved but defaulted; wrongly refused applicants would have repaid.</li>
+    <li>Raising the threshold refuses fewer people: wrongly refused falls, missed defaulters rise.</li>
+    <li>The counts table shows approved, refused, missed defaulters, wrongly refused, precision and recall at the current threshold. Precision is undefined when no one is refused; recall is undefined when no one defaults.</li>
+    <li><b>A threshold of 0.5 is not a natural cut-off.</b> It is only the midpoint of the probability scale. Nothing in the model makes 0.5 the right place to draw the line: the right threshold depends on what each error costs the bank, which the Costs tab shows.</li>
+  </ul>
+  <div class="sv-callout"><p><b>Prompt.</b> Read the recall at the threshold of 0.5 in the counts table. How many defaulters does the model miss at this threshold, and what would lowering the threshold do to that number?</p></div>
+  <div class="sv-callout"><p><b>Choose and defend.</b> Pick a threshold you would use for this bank, then explain in two sentences why you chose it over 0.5 and over the cost-minimising threshold on the Costs tab.</p></div>
+</div>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Module{% endblock %} | STEM VISUALIZATION</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/module.css') }}">
+  <script>window.MathJax = { tex: { inlineMath: [['\\(', '\\)'], ['$', '$']] } };</script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <!-- Written by Module Foundry (design kit). The module's index.html extends this file. -->
+  <header class="sv-header"><h1>{% block heading %}Module{% endblock %}</h1></header>
+  <nav class="sv-navbar" aria-label="Module sections">
+    {% for name, label in (sections if sections is defined else auto_sections) %}
+    <a href="#" class="sv-nav-link" data-page="{{ name }}">{{ label }}</a>
+    {% endfor %}
+  </nav>
+  <main>
+    <div class="sv-sections"><div id="page-content" aria-live="polite"></div></div>
+    <section class="sv-app" id="module-app" aria-label="Interactive module">
+      {{ script | safe }}
+    </section>
+  </main>
+  <script>
+    async function loadPage(page, link) {
+      document.querySelectorAll('.sv-nav-link').forEach((a) => a.classList.toggle('active', a === link));
+      const target = document.getElementById('page-content');
+      try {
+        const response = await fetch('/fragment/' + page);
+        target.innerHTML = response.ok ? await response.text() : '<p>This section could not be loaded.</p>';
+      } catch (error) {
+        target.innerHTML = '<p>This section could not be loaded.</p>';
+      }
+      // Sections arrive after the page loaded: typeset their equations now.
+      if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([target]);
+      document.dispatchEvent(new CustomEvent('sv:section', { detail: page }));
+    }
+    document.querySelectorAll('.sv-nav-link').forEach((a) => a.addEventListener('click', (event) => {
+      event.preventDefault();
+      loadPage(a.dataset.page, a);
+    }));
+    document.addEventListener('click', (event) => {
+      const jump = event.target.closest('[data-jump="app"]');
+      if (jump) { event.preventDefault(); document.getElementById('module-app').scrollIntoView({ behavior: 'smooth' }); }
+    });
+    const first = document.querySelector('.sv-nav-link');
+    if (first) loadPage(first.dataset.page, first);
+  </script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

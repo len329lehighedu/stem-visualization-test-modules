@@ -1,0 +1,18 @@
+{# section: order=20 label="Michaelis-Menten" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The science</p>
+      <h2>Michaelis-Menten kinetics</h2>
+    </div>
+  </section>
+  <div class="sv-equation">\[ v = \dfrac{V_{max}[S]}{K_m+[S]} \]</div>
+  <p>Vmax is the plateau; Km is the substrate level at half of Vmax.</p>
+  <div class="sv-equation">\[ \dfrac{1}{v}=\dfrac{K_m}{V_{max}}\dfrac{1}{[S]}+\dfrac{1}{V_{max}} \]</div>
+  <p>The Lineweaver-Burk line is this reciprocal form. Inverting small, noisy rates magnifies their error, so low-[S] points dominate the line.</p>
+  <p>The direct fit is nonlinear least squares on v versus [S], with no inversion of the data.</p>
+  <div class="sv-equation">\[ K_{m,app}=K_m\left(1+\dfrac{I}{K_i}\right) \quad\text{(competitive)} \]</div>
+  <div class="sv-equation">\[ V_{max,app}=\dfrac{V_{max}}{1+I/K_i} \quad\text{(non-competitive)} \]</div>
+  <div class="sv-callout"><p>Noise: multiplicative (proportional to the rate) or additive (constant; relatively largest at small rates). Assumptions: single substrate, steady-state rates, independent noise, [S] known exactly.</p></div>
+  <p class="sv-center"><a href="#" class="sv-jump" data-jump="app">Explore the module</a></p>
+</div>

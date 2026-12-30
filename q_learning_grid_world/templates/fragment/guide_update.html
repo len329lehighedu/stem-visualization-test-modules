@@ -1,0 +1,10 @@
+{# section: order=50 label="Single update guide" #}
+<div class="sv-page">
+  <section class="sv-hero"><div><p class="sv-eyebrow">Single update tab</p><h2>One update at a time</h2></div></section>
+  <ol class="sv-steps">
+    <li><b>Take one step</b><span>an epsilon-greedy move from the current cell, then one Q-update</span></li>
+    <li><b>Read the numbers</b><span>s, a, r, s', old Q, max next Q, target, error, new Q</span></li>
+    <li><b>Reset table</b><span>starts again at -1 everywhere</span></li>
+  </ol>
+  <p>The new value equals the old value plus alpha times the error. Q persists across clicks; changing the layout starts a fresh table.</p>
+</div>

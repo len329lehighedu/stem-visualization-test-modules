@@ -1,0 +1,20 @@
+{# section: order=10 label="About" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The question</p>
+      <h2>How does an agent learn a good route in a grid world from rewards alone?</h2>
+      <p class="sv-lead">A small grid has walls, a goal (+1) and a trap (-1). Every move costs a little. The agent learns which moves pay off by trying them.</p>
+    </div>
+    <ol class="sv-steps">
+      <li><b>Try</b><span>take moves, some random</span></li>
+      <li><b>Observe</b><span>reward and next cell</span></li>
+      <li><b>Nudge</b><span>adjust the value of the move taken</span></li>
+      <li><b>Repeat</b><span>over many episodes</span></li>
+    </ol>
+  </section>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>Why it matters</h3><p>The same idea underlies many learning agents, and its failure modes, such as too little exploration, appear in real systems.</p></div>
+  </div>
+  <p class="sv-center"><a href="#" class="sv-jump" data-jump="app">Go to the Learn tab</a></p>
+</div>
