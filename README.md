@@ -40,4 +40,5 @@ These are test results, not finished modules: some have small open points. They 
 | [sindy](sindy/) | Finds the equation behind noisy time series (Van der Pol, damped spring, Lorenz, or your own CSV) |
 | [sindy_against_neural_network](sindy_against_neural_network/) | SINDy beside a small neural network on the same noisy data: which one still holds outside the training range |
 | [sorting_algorithms](sorting_algorithms/) | Quicksort against bubble sort, step by step |
+| [support_vector_machine](support_vector_machine/) | How a support vector machine separates two classes: margin, support vectors, C, and why a kernel helps |
 | [waves](waves/) | Waves for high school students |

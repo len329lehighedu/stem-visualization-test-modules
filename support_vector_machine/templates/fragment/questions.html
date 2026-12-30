@@ -1,0 +1,12 @@
+{# section: order=900 label="Questions" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div><p class="sv-eyebrow">Questions</p><h2>Check your understanding</h2></div>
+  </section>
+  <div class="sv-qa"><details><summary>Why does moving a point far from the margin leave the boundary unchanged, while moving a support vector changes it?</summary><p>Only support vectors define the boundary; a point outside the margin is not one of them.</p></details></div>
+  <div class="sv-qa"><details><summary>Why does margin width not grow when C increases on the overlap dataset?</summary><p>Large C punishes violations, which narrows the margin; with the linear kernel ||w|| does not decrease as C rises.</p></details></div>
+  <div class="sv-qa"><details><summary>On ring data, why does the linear kernel stay near chance accuracy?</summary><p>A straight line cannot separate an inner disc from an outer ring.</p></details></div>
+  <div class="sv-qa"><details><summary>Why might a very narrow RBF kernel get near-perfect training accuracy but worse test accuracy?</summary><p>Islands around single training points fit the training set and do not generalise.</p></details></div>
+  <div class="sv-qa"><details><summary>Why is the lifted ring view a picture of the idea rather than the actual RBF computation?</summary><p>The RBF kernel does not compute z = x1² + x2²; the lift only illustrates why a flat cut can work.</p></details></div>
+  <div class="sv-qa"><details><summary>Why can the best training accuracy point differ from the best test accuracy point in the sweep?</summary><p>Training accuracy keeps rising with flexibility, while test accuracy falls once the model overfits.</p></details></div>
+</div>

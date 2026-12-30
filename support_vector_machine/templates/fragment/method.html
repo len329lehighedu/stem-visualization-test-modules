@@ -1,0 +1,17 @@
+{# section: order=20 label="Method" #}
+<div class="sv-page">
+  <section class="sv-hero">
+    <div><p class="sv-eyebrow">Method</p><h2>The few formulas behind the module</h2></div>
+  </section>
+  <div class="sv-equation">\[ f(x) = w\cdot x + b, \qquad \text{class} = \operatorname{sign} f(x) \]</div>
+  <div class="sv-equation">\[ \text{margin width} = \frac{2}{\lVert w\rVert} \quad \text{(linear kernel; margin lines } f=\pm 1) \]</div>
+  <div class="sv-equation">\[ \text{support vectors: } y\,f(x) \le 1 \]</div>
+  <div class="sv-equation">\[ \min_{w,b}\ \tfrac12\lVert w\rVert^2 + C\sum_i \xi_i \]</div>
+  <div class="sv-equation">\[ k(x,x') = \exp\!\left(-\gamma\lVert x-x'\rVert^2\right), \qquad \sigma = \frac{1}{\sqrt{2\gamma}} \]</div>
+  <div class="sv-cards">
+    <div class="sv-card"><h3>C</h3><p>Small C tolerates mistakes for a wide margin; large C punishes them.</p></div>
+    <div class="sv-card"><h3>Gamma</h3><p>Small gamma is a wide, almost linear kernel; large gamma is narrow and island-like.</p></div>
+    <div class="sv-card"><h3>Accuracy</h3><p>Train and test accuracy use separate points; the test set is never used in fitting.</p></div>
+  </div>
+  <div class="sv-callout">The ring lift z = x1² + x2² is an illustration of the idea, not the RBF feature map.</div>
+</div>
